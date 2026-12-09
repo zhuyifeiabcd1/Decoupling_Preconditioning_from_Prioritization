@@ -1,0 +1,98 @@
+{
+  "c2_400k/cfg_1@clean": {
+    "fid": 20.471326780718982,
+    "ref": "imagenet256 train full (1.28M)",
+    "mode": "clean",
+    "n_gen": 50000
+  },
+  "c2_400k/cfg_1.5@clean": {
+    "fid": 10.78358269777732,
+    "ref": "imagenet256 train full (1.28M)",
+    "mode": "clean",
+    "n_gen": 50000
+  },
+  "c1_400k/cfg_1@clean": {
+    "fid": 42.633668897321684,
+    "ref": "imagenet256 train full (1.28M)",
+    "mode": "clean",
+    "n_gen": 50000
+  },
+  "c1_400k/cfg_1.5@clean": {
+    "fid": 24.899178894068143,
+    "ref": "imagenet256 train full (1.28M)",
+    "mode": "clean",
+    "n_gen": 50000
+  },
+  "g5_110k/cfg_1@clean": {
+    "fid": 26.898940420446934,
+    "ref": "imagenet256 train full (1.28M)",
+    "mode": "clean",
+    "n_gen": 50000
+  },
+  "g5_110k/cfg_1.5@clean": {
+    "fid": 17.118346387687268,
+    "ref": "imagenet256 train full (1.28M)",
+    "mode": "clean",
+    "n_gen": 50000
+  },
+  "c2_400k/cfg_1@legacy_tensorflow": {
+    "fid": 20.214699216617305,
+    "ref": "imagenet256 train full (1.28M)",
+    "mode": "legacy_tensorflow",
+    "n_gen": 50000
+  },
+  "c2_400k/cfg_1.5@legacy_tensorflow": {
+    "fid": 10.639496101965278,
+    "ref": "imagenet256 train full (1.28M)",
+    "mode": "legacy_tensorflow",
+    "n_gen": 50000
+  },
+  "c1_400k/cfg_1@legacy_tensorflow": {
+    "fid": 42.529778841260224,
+    "ref": "imagenet256 train full (1.28M)",
+    "mode": "legacy_tensorflow",
+    "n_gen": 50000
+  },
+  "c1_400k/cfg_1.5@legacy_tensorflow": {
+    "fid": 24.829202744898623,
+    "ref": "imagenet256 train full (1.28M)",
+    "mode": "legacy_tensorflow",
+    "n_gen": 50000
+  },
+  "g5_110k/cfg_1@legacy_tensorflow": {
+    "fid": 26.5711102413851,
+    "ref": "imagenet256 train full (1.28M)",
+    "mode": "legacy_tensorflow",
+    "n_gen": 50000
+  },
+  "g5_110k/cfg_1.5@legacy_tensorflow": {
+    "fid": 16.91521057430498,
+    "ref": "imagenet256 train full (1.28M)",
+    "mode": "legacy_tensorflow",
+    "n_gen": 50000
+  },
+  "c2_400k/cfg_2@legacy_tensorflow": {
+    "fid": 9.731806551663851,
+    "ref": "imagenet256 train full (1.28M)",
+    "mode": "legacy_tensorflow",
+    "n_gen": 50000
+  },
+  "c2_400k/cfg_2@clean": {
+    "fid": 9.858410599500587,
+    "ref": "imagenet256 train full (1.28M)",
+    "mode": "clean",
+    "n_gen": 50000
+  },
+  "c1_400k/cfg_3.5@legacy_tensorflow": {
+    "fid": 17.151319632882576,
+    "ref": "imagenet256 train full (1.28M)",
+    "mode": "legacy_tensorflow",
+    "n_gen": 50000
+  },
+  "c1_400k/cfg_3.5@clean": {
+    "fid": 17.277651295000567,
+    "ref": "imagenet256 train full (1.28M)",
+    "mode": "clean",
+    "n_gen": 50000
+  }
+}

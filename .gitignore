@@ -7,9 +7,9 @@ dist/
 build/
 .venv/
 venv/
-data/
-runs/
-outputs/
+/data/
+/runs/
+/outputs/
 *.pt
 *.pth
 *.safetensors

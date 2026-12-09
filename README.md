@@ -183,6 +183,29 @@ python scripts/train_rebuttal.py \
 
 ---
 
+## Released Evaluation & Training Logs (`results/`)
+
+All raw numerical outputs backing every table, figure, and diagnostic claim in the paper and technical appendices are included under [`results/`](results/):
+
+- **`results/runs/<run_id>/metrics.jsonl`** (32 runs): Per-milestone FID-10k trajectories (`no-CFG` and `CFG 1.5`, per-seed and averaged) for every main, factorial, dose-sweep, LR-grid, lognormal-$t$, SD-VAE, and appendix stability/seed run.
+- **`results/analysis/`** (11 files):
+  - `std_fid.json`: Full-ImageNet-train (1.28M) FID-50k (`legacy_tensorflow` and `clean`) for 400k fp32 & 110k bf16 endpoints (Table 2, App. C.3).
+  - `eval50k.json`: Fixed 50k-subset FID-50k and CovAlign 400k CFG sweep (App. C.3).
+  - `kid_bootstrap.json`: Clean FID-50k, 200-resample bootstrap spread, and KID (Table 3, App. C.4).
+  - `baseline_cfg_sweep.json`: Equal MSE 400k CFG sweep across scales 1.0–3.5 (Sec. 5.2, App. C.3).
+  - `full_suite.json`: 60k Inception Score, precision, recall, and `torch-fidelity` FID (Sec. 5.2, App. C.1).
+  - `band_fine.json`: 10-band decoder reconstruction rFID / ResNet-50 top-1 & linear probe accuracy (Table 1, Fig. 5c, App. F.2).
+  - `g2_band_profile.json`: Per-eigenband velocity-error ratios at 25k (Sec. 4, App. D.3, Fig. A1).
+  - `decoder_gain.json`: Local directional gain sanity check across 20 eigen-indices (App. F.1).
+  - `attn_entropy.json`, `logit_growth.json`, `rescue_logits.json`: Attention-logit and entropy stability diagnostics (App. E).
+- **`results/extended/`** (7 files):
+  - `fid50k_minsnr5_equal_100k.json`, `fid50k_minsnr5_covalign_100k.json`: Min-SNR-5 100k fp32 FID-50k & KID (Sec. 5.3).
+  - `fid50k_maeb_equal_50k.json`, `fid50k_maeb_covalign_50k.json`: MAE-B RAE 50k fp32 FID-50k & KID (Sec. 5.3).
+  - `probe_mae_b.json`, `probe_sdvae.json`: Pre-training decoder-band probes for MAE-B and SD-VAE (Sec. 5.3).
+  - `actual_error_repair_400k.json`: One-step $x_0$ band-repair LPIPS measurements on 2k validation images (Sec. 4).
+
+---
+
 ## Citation
 
 If you find this code or our checkpoints useful, please cite:

@@ -1,0 +1,74 @@
+{
+  "g5_fixg1/cfg_1_seed_0": {
+    "inception_score_mean": 37.220697010022285,
+    "inception_score_std": 1.4518704140371215,
+    "frechet_inception_distance": 40.59451318408287,
+    "precision": 0.637499988079071,
+    "recall": 0.20377999544143677,
+    "f_score": 0.3088383111673126,
+    "tool": "torch-fidelity-0.4.0"
+  },
+  "g5_fixg1/cfg_1_seed_1": {
+    "inception_score_mean": 37.78865354476749,
+    "inception_score_std": 1.2691721490049481,
+    "frechet_inception_distance": 40.62240520320529,
+    "precision": 0.6365000009536743,
+    "recall": 0.20117999613285065,
+    "f_score": 0.3057278869634823,
+    "tool": "torch-fidelity-0.4.0"
+  },
+  "g5_fixg1/cfg_1.5_seed_0": {
+    "inception_score_mean": 63.24199173416203,
+    "inception_score_std": 2.9499225703614544,
+    "frechet_inception_distance": 28.473805698138335,
+    "precision": 0.6991999745368958,
+    "recall": 0.19835999608039856,
+    "f_score": 0.309045208674285,
+    "tool": "torch-fidelity-0.4.0"
+  },
+  "g5_fixg1/cfg_1.5_seed_1": {
+    "inception_score_mean": 63.95484709210086,
+    "inception_score_std": 2.297396872408147,
+    "frechet_inception_distance": 28.726786510775128,
+    "precision": 0.7027000188827515,
+    "recall": 0.20350000262260437,
+    "f_score": 0.3156024107083933,
+    "tool": "torch-fidelity-0.4.0"
+  },
+  "diag/cfg_1_seed_0": {
+    "inception_score_mean": 22.14080008629011,
+    "inception_score_std": 0.8177300065654362,
+    "frechet_inception_distance": 70.8811610440323,
+    "precision": 0.5113000273704529,
+    "recall": 0.08782000094652176,
+    "f_score": 0.14989440100598142,
+    "tool": "torch-fidelity-0.4.0"
+  },
+  "diag/cfg_1_seed_1": {
+    "inception_score_mean": 21.66288051507964,
+    "inception_score_std": 0.8032545906145164,
+    "frechet_inception_distance": 70.92354329068576,
+    "precision": 0.512499988079071,
+    "recall": 0.09374000132083893,
+    "f_score": 0.15849086302279877,
+    "tool": "torch-fidelity-0.4.0"
+  },
+  "diag/cfg_1.5_seed_0": {
+    "inception_score_mean": 35.901953392923886,
+    "inception_score_std": 0.8750952136654204,
+    "frechet_inception_distance": 52.44176728363692,
+    "precision": 0.582099974155426,
+    "recall": 0.09415999799966812,
+    "f_score": 0.16209899937567643,
+    "tool": "torch-fidelity-0.4.0"
+  },
+  "diag/cfg_1.5_seed_1": {
+    "inception_score_mean": 36.10925394701714,
+    "inception_score_std": 0.9983876340307856,
+    "frechet_inception_distance": 52.24893397370323,
+    "precision": 0.5770000219345093,
+    "recall": 0.09269999712705612,
+    "f_score": 0.15973689369336333,
+    "tool": "torch-fidelity-0.4.0"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "g5_110k/cfg_1": {
+    "fid": 27.293563421598492,
+    "n": 50000,
+    "seed": 0,
+    "ckpt": "runs/g5_fixedgamma/last.pt",
+    "ref": "in256_train50k(cleanfid)"
+  },
+  "g5_110k/cfg_1.5": {
+    "fid": 17.66610001240616,
+    "n": 50000,
+    "seed": 0,
+    "ckpt": "runs/g5_fixedgamma/last.pt",
+    "ref": "in256_train50k(cleanfid)"
+  },
+  "c2_400k/cfg_1": {
+    "fid": 20.908462646852172,
+    "n": 50000,
+    "seed": 0,
+    "ckpt": "runs/c2_fixg1_conv/step_0400000.pt",
+    "ref": "in256_train50k(cleanfid)"
+  },
+  "c2_400k/cfg_1.5": {
+    "fid": 11.397707127742706,
+    "n": 50000,
+    "seed": 0,
+    "ckpt": "runs/c2_fixg1_conv/step_0400000.pt",
+    "ref": "in256_train50k(cleanfid)"
+  },
+  "c1_400k/cfg_1": {
+    "fid": 42.90418582834377,
+    "n": 50000,
+    "seed": 0,
+    "ckpt": "runs/c1_diag_conv/step_0400000.pt",
+    "ref": "in256_train50k(cleanfid)"
+  },
+  "c1_400k/cfg_1.5": {
+    "fid": 25.350957886163997,
+    "n": 50000,
+    "seed": 0,
+    "ckpt": "runs/c1_diag_conv/step_0400000.pt",
+    "ref": "in256_train50k(cleanfid)"
+  },
+  "c2sweep10k/cfg_1.35": {
+    "fid": 15.088245901471282,
+    "n": 10000,
+    "seed": 0,
+    "ckpt": "runs/c2_fixg1_conv/step_0400000.pt",
+    "ref": "in256_train50k(cleanfid)"
+  },
+  "c2sweep10k/cfg_1.75": {
+    "fid": 12.781220823026615,
+    "n": 10000,
+    "seed": 0,
+    "ckpt": "runs/c2_fixg1_conv/step_0400000.pt",
+    "ref": "in256_train50k(cleanfid)"
+  },
+  "c2sweep10k/cfg_2": {
+    "fid": 12.658547241856354,
+    "n": 10000,
+    "seed": 0,
+    "ckpt": "runs/c2_fixg1_conv/step_0400000.pt",
+    "ref": "in256_train50k(cleanfid)"
+  },
+  "c2sweep10k/cfg_2.25": {
+    "fid": 13.095432322037084,
+    "n": 10000,
+    "seed": 0,
+    "ckpt": "runs/c2_fixg1_conv/step_0400000.pt",
+    "ref": "in256_train50k(cleanfid)"
+  },
+  "c2best50k/cfg_2": {
+    "fid": 10.547930852894979,
+    "n": 50000,
+    "seed": 0,
+    "ckpt": "runs/c2_fixg1_conv/step_0400000.pt",
+    "ref": "in256_train50k(cleanfid)"
+  },
+  "c1best50k/cfg_3.5": {
+    "fid": 17.930110502632203,
+    "n": 50000,
+    "seed": 0,
+    "ckpt": "runs/c1_diag_conv/step_0400000.pt",
+    "ref": "in256_train50k(cleanfid)"
+  }
+}

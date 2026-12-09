@@ -1,0 +1,44 @@
+{
+  "run_id": "e4_b_cov_minsnr5_fp32_s0",
+  "ckpt": "runs/e4_b_cov_minsnr5_fp32_s0/ema_step_0100000.pt",
+  "step": 100000,
+  "tier": "fid50k",
+  "n": 50000,
+  "cfg_scale": 1.0,
+  "sampler_steps": 50,
+  "shift_alpha": 3.0,
+  "weights": "ema",
+  "started": "2026-10-27 05:19:41 CST",
+  "sampling": {
+    "shards": 4,
+    "devices": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "seeding": "per batch: seed * 1000003 + batch_start (s04 batch_seed)",
+    "batch_size": 125,
+    "sample_seconds": 386.5514359474182
+  },
+  "sample_seconds": 386.55159521102905,
+  "fid_tf_full": 64.11647503970744,
+  "fid_clean_full": 64.70127138422481,
+  "fid_clean_full_boot": {
+    "ci95": [
+      65.00867221352537,
+      65.74855483812813
+    ],
+    "std": 0.1772001877820564,
+    "n_boot": 200,
+    "unit": "generated samples (reference fixed); not training-seed variance"
+  },
+  "kid": 0.06214387337087091,
+  "kid_ref": "in256_train50k clean features (fixed 50k train subset)",
+  "refs": {
+    "fid_tf_full": "in256_trainfull_tf legacy_tensorflow (1.28M)",
+    "fid_clean_full": "in256_trainfull clean (1.28M)"
+  },
+  "eval_seconds": 449.59650564193726,
+  "finished": "2026-10-27 05:27:11 CST"
+}

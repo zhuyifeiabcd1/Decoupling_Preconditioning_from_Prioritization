@@ -1,0 +1,1088 @@
+{
+  "r004_shift3_diag": {
+    "desc": "equal-weight baseline (bf16, collapses ~63.5k)",
+    "points": {
+      "step_0025000": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 31.539173126220703,
+            "entropy_norm_mean": 0.5585054829716682,
+            "entropy_min_head_norm": 0.41144803166389465,
+            "worst_block": 2,
+            "q_rms_max": 1.4869545698165894,
+            "k_rms_max": 1.5968867540359497
+          },
+          "0.3": {
+            "max_logit": 19.742557525634766,
+            "entropy_norm_mean": 0.7080724736054739,
+            "entropy_min_head_norm": 0.5136173367500305,
+            "worst_block": 2,
+            "q_rms_max": 1.2483235597610474,
+            "k_rms_max": 1.443888545036316
+          },
+          "0.5": {
+            "max_logit": 16.411712646484375,
+            "entropy_norm_mean": 0.7891360918680826,
+            "entropy_min_head_norm": 0.5605707764625549,
+            "worst_block": 2,
+            "q_rms_max": 1.0652843713760376,
+            "k_rms_max": 1.2637369632720947
+          },
+          "0.7": {
+            "max_logit": 13.663823127746582,
+            "entropy_norm_mean": 0.8605842739343643,
+            "entropy_min_head_norm": 0.6078979969024658,
+            "worst_block": 2,
+            "q_rms_max": 0.8876047730445862,
+            "k_rms_max": 1.0791199207305908
+          },
+          "0.9": {
+            "max_logit": 10.294960021972656,
+            "entropy_norm_mean": 0.9512179046869278,
+            "entropy_min_head_norm": 0.6683050990104675,
+            "worst_block": 2,
+            "q_rms_max": 0.7226868271827698,
+            "k_rms_max": 0.9640591144561768
+          }
+        },
+        "max_logit": 31.539173126220703,
+        "entropy_norm_mean": 0.7735032454133034,
+        "entropy_min_head_norm": 0.41144803166389465,
+        "q_rms_max": 1.4869545698165894
+      },
+      "step_0050000": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 49.110511779785156,
+            "entropy_norm_mean": 0.5326782688498497,
+            "entropy_min_head_norm": 0.3035414516925812,
+            "worst_block": 4,
+            "q_rms_max": 1.6886374950408936,
+            "k_rms_max": 2.832167148590088
+          },
+          "0.3": {
+            "max_logit": 31.42277717590332,
+            "entropy_norm_mean": 0.6906494597593943,
+            "entropy_min_head_norm": 0.4856475293636322,
+            "worst_block": 2,
+            "q_rms_max": 1.3435091972351074,
+            "k_rms_max": 2.5199949741363525
+          },
+          "0.5": {
+            "max_logit": 25.939159393310547,
+            "entropy_norm_mean": 0.7744955172141393,
+            "entropy_min_head_norm": 0.5130953788757324,
+            "worst_block": 2,
+            "q_rms_max": 1.1579738855361938,
+            "k_rms_max": 2.3287289142608643
+          },
+          "0.7": {
+            "max_logit": 22.52504539489746,
+            "entropy_norm_mean": 0.8368320216735204,
+            "entropy_min_head_norm": 0.5371977686882019,
+            "worst_block": 2,
+            "q_rms_max": 0.9980589747428894,
+            "k_rms_max": 2.198575735092163
+          },
+          "0.9": {
+            "max_logit": 16.350542068481445,
+            "entropy_norm_mean": 0.9207206219434738,
+            "entropy_min_head_norm": 0.599273681640625,
+            "worst_block": 2,
+            "q_rms_max": 0.8234022259712219,
+            "k_rms_max": 2.025158405303955
+          }
+        },
+        "max_logit": 49.110511779785156,
+        "entropy_norm_mean": 0.7510751778880755,
+        "entropy_min_head_norm": 0.3035414516925812,
+        "q_rms_max": 1.6886374950408936
+      },
+      "last": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 77.06859588623047,
+            "entropy_norm_mean": 0.5347210541367531,
+            "entropy_min_head_norm": 0.2168084681034088,
+            "worst_block": 4,
+            "q_rms_max": 1.7897270917892456,
+            "k_rms_max": 4.33407735824585
+          },
+          "0.3": {
+            "max_logit": 56.965702056884766,
+            "entropy_norm_mean": 0.6923128167788187,
+            "entropy_min_head_norm": 0.4094928801059723,
+            "worst_block": 4,
+            "q_rms_max": 1.3974039554595947,
+            "k_rms_max": 3.8956098556518555
+          },
+          "0.5": {
+            "max_logit": 46.33723068237305,
+            "entropy_norm_mean": 0.7744263410568237,
+            "entropy_min_head_norm": 0.5052316784858704,
+            "worst_block": 2,
+            "q_rms_max": 1.1796255111694336,
+            "k_rms_max": 3.653963088989258
+          },
+          "0.7": {
+            "max_logit": 38.36884689331055,
+            "entropy_norm_mean": 0.835184911886851,
+            "entropy_min_head_norm": 0.5263110995292664,
+            "worst_block": 2,
+            "q_rms_max": 1.0255481004714966,
+            "k_rms_max": 3.5011324882507324
+          },
+          "0.9": {
+            "max_logit": 27.122461318969727,
+            "entropy_norm_mean": 0.9166997373104095,
+            "entropy_min_head_norm": 0.5870656967163086,
+            "worst_block": 2,
+            "q_rms_max": 0.8479287624359131,
+            "k_rms_max": 3.2877752780914307
+          }
+        },
+        "max_logit": 77.06859588623047,
+        "entropy_norm_mean": 0.7506689722339311,
+        "entropy_min_head_norm": 0.2168084681034088,
+        "q_rms_max": 1.7897270917892456
+      }
+    }
+  },
+  "g5_fixedgamma": {
+    "desc": "gamma=1 (bf16, stable)",
+    "points": {
+      "step_0025000": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 23.532501220703125,
+            "entropy_norm_mean": 0.616136834025383,
+            "entropy_min_head_norm": 0.39371901750564575,
+            "worst_block": 8,
+            "q_rms_max": 1.2286471128463745,
+            "k_rms_max": 1.2439228296279907
+          },
+          "0.3": {
+            "max_logit": 17.427038192749023,
+            "entropy_norm_mean": 0.728777160247167,
+            "entropy_min_head_norm": 0.5209411978721619,
+            "worst_block": 8,
+            "q_rms_max": 1.0850419998168945,
+            "k_rms_max": 1.1295324563980103
+          },
+          "0.5": {
+            "max_logit": 16.47870635986328,
+            "entropy_norm_mean": 0.7895653396844864,
+            "entropy_min_head_norm": 0.5312713980674744,
+            "worst_block": 5,
+            "q_rms_max": 1.0670641660690308,
+            "k_rms_max": 1.1184061765670776
+          },
+          "0.7": {
+            "max_logit": 17.49990463256836,
+            "entropy_norm_mean": 0.8341924250125885,
+            "entropy_min_head_norm": 0.5378373861312866,
+            "worst_block": 5,
+            "q_rms_max": 1.0513551235198975,
+            "k_rms_max": 1.1141358613967896
+          },
+          "0.9": {
+            "max_logit": 14.891218185424805,
+            "entropy_norm_mean": 0.8977922002474467,
+            "entropy_min_head_norm": 0.5953623056411743,
+            "worst_block": 5,
+            "q_rms_max": 0.9392451047897339,
+            "k_rms_max": 1.0101057291030884
+          }
+        },
+        "max_logit": 23.532501220703125,
+        "entropy_norm_mean": 0.7732927918434143,
+        "entropy_min_head_norm": 0.39371901750564575,
+        "q_rms_max": 1.2286471128463745
+      },
+      "step_0050000": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 30.687156677246094,
+            "entropy_norm_mean": 0.559927855928739,
+            "entropy_min_head_norm": 0.18424150347709656,
+            "worst_block": 8,
+            "q_rms_max": 1.423835039138794,
+            "k_rms_max": 1.5979048013687134
+          },
+          "0.3": {
+            "max_logit": 21.49213409423828,
+            "entropy_norm_mean": 0.6944780002037684,
+            "entropy_min_head_norm": 0.3436853885650635,
+            "worst_block": 8,
+            "q_rms_max": 1.1981377601623535,
+            "k_rms_max": 1.473286747932434
+          },
+          "0.5": {
+            "max_logit": 21.762985229492188,
+            "entropy_norm_mean": 0.7614733129739761,
+            "entropy_min_head_norm": 0.44910576939582825,
+            "worst_block": 8,
+            "q_rms_max": 1.17672860622406,
+            "k_rms_max": 1.418184518814087
+          },
+          "0.7": {
+            "max_logit": 23.1145076751709,
+            "entropy_norm_mean": 0.8080787161986033,
+            "entropy_min_head_norm": 0.4534979462623596,
+            "worst_block": 5,
+            "q_rms_max": 1.1656100749969482,
+            "k_rms_max": 1.378693699836731
+          },
+          "0.9": {
+            "max_logit": 19.69469451904297,
+            "entropy_norm_mean": 0.8697623958190283,
+            "entropy_min_head_norm": 0.5050532817840576,
+            "worst_block": 5,
+            "q_rms_max": 1.06540048122406,
+            "k_rms_max": 1.3375333547592163
+          }
+        },
+        "max_logit": 30.687156677246094,
+        "entropy_norm_mean": 0.738744056224823,
+        "entropy_min_head_norm": 0.18424150347709656,
+        "q_rms_max": 1.423835039138794
+      },
+      "step_0075000": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 33.089107513427734,
+            "entropy_norm_mean": 0.5620787044366201,
+            "entropy_min_head_norm": 0.10237016528844833,
+            "worst_block": 8,
+            "q_rms_max": 1.466257929801941,
+            "k_rms_max": 2.2499301433563232
+          },
+          "0.3": {
+            "max_logit": 26.441923141479492,
+            "entropy_norm_mean": 0.6938763310511907,
+            "entropy_min_head_norm": 0.25614580512046814,
+            "worst_block": 8,
+            "q_rms_max": 1.2270622253417969,
+            "k_rms_max": 2.1478283405303955
+          },
+          "0.5": {
+            "max_logit": 23.44228744506836,
+            "entropy_norm_mean": 0.7579293747742971,
+            "entropy_min_head_norm": 0.382869154214859,
+            "worst_block": 8,
+            "q_rms_max": 1.1957634687423706,
+            "k_rms_max": 2.0931272506713867
+          },
+          "0.7": {
+            "max_logit": 23.839611053466797,
+            "entropy_norm_mean": 0.8032398770252863,
+            "entropy_min_head_norm": 0.4332539439201355,
+            "worst_block": 5,
+            "q_rms_max": 1.181044101715088,
+            "k_rms_max": 2.0498385429382324
+          },
+          "0.9": {
+            "max_logit": 21.76772689819336,
+            "entropy_norm_mean": 0.8638791541258494,
+            "entropy_min_head_norm": 0.4848627746105194,
+            "worst_block": 5,
+            "q_rms_max": 1.0841706991195679,
+            "k_rms_max": 2.011720657348633
+          }
+        },
+        "max_logit": 33.089107513427734,
+        "entropy_norm_mean": 0.7362006882826486,
+        "entropy_min_head_norm": 0.10237016528844833,
+        "q_rms_max": 1.466257929801941
+      },
+      "step_0100000": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 39.26388168334961,
+            "entropy_norm_mean": 0.5643622701366743,
+            "entropy_min_head_norm": 0.07941325753927231,
+            "worst_block": 8,
+            "q_rms_max": 1.511842131614685,
+            "k_rms_max": 3.0990734100341797
+          },
+          "0.3": {
+            "max_logit": 31.712759017944336,
+            "entropy_norm_mean": 0.6948164502779642,
+            "entropy_min_head_norm": 0.22662833333015442,
+            "worst_block": 8,
+            "q_rms_max": 1.2489434480667114,
+            "k_rms_max": 2.9985733032226562
+          },
+          "0.5": {
+            "max_logit": 30.505657196044922,
+            "entropy_norm_mean": 0.7561512937148412,
+            "entropy_min_head_norm": 0.3598599433898926,
+            "worst_block": 8,
+            "q_rms_max": 1.2017463445663452,
+            "k_rms_max": 2.94460129737854
+          },
+          "0.7": {
+            "max_logit": 30.336999893188477,
+            "entropy_norm_mean": 0.8004921625057856,
+            "entropy_min_head_norm": 0.425182044506073,
+            "worst_block": 5,
+            "q_rms_max": 1.184537649154663,
+            "k_rms_max": 2.8997445106506348
+          },
+          "0.9": {
+            "max_logit": 27.70258903503418,
+            "entropy_norm_mean": 0.8602779656648636,
+            "entropy_min_head_norm": 0.4770631492137909,
+            "worst_block": 5,
+            "q_rms_max": 1.0882515907287598,
+            "k_rms_max": 2.862046003341675
+          }
+        },
+        "max_logit": 39.26388168334961,
+        "entropy_norm_mean": 0.7352200284600258,
+        "entropy_min_head_norm": 0.07941325753927231,
+        "q_rms_max": 1.511842131614685
+      },
+      "last": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 46.032958984375,
+            "entropy_norm_mean": 0.5655354162057241,
+            "entropy_min_head_norm": 0.07536148279905319,
+            "worst_block": 8,
+            "q_rms_max": 1.600189208984375,
+            "k_rms_max": 3.498603105545044
+          },
+          "0.3": {
+            "max_logit": 38.584468841552734,
+            "entropy_norm_mean": 0.6950648576021194,
+            "entropy_min_head_norm": 0.2205684781074524,
+            "worst_block": 8,
+            "q_rms_max": 1.3131515979766846,
+            "k_rms_max": 3.39835786819458
+          },
+          "0.5": {
+            "max_logit": 36.664974212646484,
+            "entropy_norm_mean": 0.7557308475176493,
+            "entropy_min_head_norm": 0.35498929023742676,
+            "worst_block": 8,
+            "q_rms_max": 1.2026935815811157,
+            "k_rms_max": 3.343621253967285
+          },
+          "0.7": {
+            "max_logit": 36.06926345825195,
+            "entropy_norm_mean": 0.7996396670738856,
+            "entropy_min_head_norm": 0.4231152832508087,
+            "worst_block": 5,
+            "q_rms_max": 1.1844978332519531,
+            "k_rms_max": 3.2978663444519043
+          },
+          "0.9": {
+            "max_logit": 31.98407745361328,
+            "entropy_norm_mean": 0.8592804421981176,
+            "entropy_min_head_norm": 0.4750463366508484,
+            "worst_block": 5,
+            "q_rms_max": 1.087971806526184,
+            "k_rms_max": 3.2586474418640137
+          }
+        },
+        "max_logit": 46.032958984375,
+        "entropy_norm_mean": 0.7350502461194992,
+        "entropy_min_head_norm": 0.07536148279905319,
+        "q_rms_max": 1.600189208984375
+      }
+    }
+  },
+  "r004_shift3_zca": {
+    "desc": "ZCA coords (collapses by 25k)",
+    "points": {
+      "step_0025000": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 120.76497650146484,
+            "entropy_norm_mean": 0.5259863287210464,
+            "entropy_min_head_norm": 0.40044206380844116,
+            "worst_block": 2,
+            "q_rms_max": 2.6319479942321777,
+            "k_rms_max": 3.6632444858551025
+          },
+          "0.3": {
+            "max_logit": 68.90789794921875,
+            "entropy_norm_mean": 0.6680857439835867,
+            "entropy_min_head_norm": 0.5364841222763062,
+            "worst_block": 2,
+            "q_rms_max": 1.9429774284362793,
+            "k_rms_max": 2.791017770767212
+          },
+          "0.5": {
+            "max_logit": 37.957855224609375,
+            "entropy_norm_mean": 0.7590150336424509,
+            "entropy_min_head_norm": 0.6134543418884277,
+            "worst_block": 2,
+            "q_rms_max": 1.4591113328933716,
+            "k_rms_max": 2.142845392227173
+          },
+          "0.7": {
+            "max_logit": 19.881389617919922,
+            "entropy_norm_mean": 0.8536759167909622,
+            "entropy_min_head_norm": 0.6756271123886108,
+            "worst_block": 2,
+            "q_rms_max": 1.076222538948059,
+            "k_rms_max": 1.6559406518936157
+          },
+          "0.9": {
+            "max_logit": 11.22833251953125,
+            "entropy_norm_mean": 0.9633773763974508,
+            "entropy_min_head_norm": 0.7455417513847351,
+            "worst_block": 2,
+            "q_rms_max": 0.7167657613754272,
+            "k_rms_max": 1.2078838348388672
+          }
+        },
+        "max_logit": 120.76497650146484,
+        "entropy_norm_mean": 0.7540280799070994,
+        "entropy_min_head_norm": 0.40044206380844116,
+        "q_rms_max": 2.6319479942321777
+      },
+      "last": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 442.1174011230469,
+            "entropy_norm_mean": 0.5089476356903712,
+            "entropy_min_head_norm": 0.3694256842136383,
+            "worst_block": 2,
+            "q_rms_max": 4.333226680755615,
+            "k_rms_max": 8.348727226257324
+          },
+          "0.3": {
+            "max_logit": 256.36395263671875,
+            "entropy_norm_mean": 0.660623237490654,
+            "entropy_min_head_norm": 0.5019580125808716,
+            "worst_block": 2,
+            "q_rms_max": 3.1879642009735107,
+            "k_rms_max": 6.469797134399414
+          },
+          "0.5": {
+            "max_logit": 146.89781188964844,
+            "entropy_norm_mean": 0.7510553995768229,
+            "entropy_min_head_norm": 0.5693278312683105,
+            "worst_block": 2,
+            "q_rms_max": 2.342970132827759,
+            "k_rms_max": 5.007668972015381
+          },
+          "0.7": {
+            "max_logit": 77.74272918701172,
+            "entropy_norm_mean": 0.8382680863142014,
+            "entropy_min_head_norm": 0.624564528465271,
+            "worst_block": 2,
+            "q_rms_max": 1.6618740558624268,
+            "k_rms_max": 3.770355224609375
+          },
+          "0.9": {
+            "max_logit": 29.860572814941406,
+            "entropy_norm_mean": 0.9580186357100805,
+            "entropy_min_head_norm": 0.6993727087974548,
+            "worst_block": 2,
+            "q_rms_max": 0.9692856073379517,
+            "k_rms_max": 2.5274059772491455
+          }
+        },
+        "max_logit": 442.1174011230469,
+        "entropy_norm_mean": 0.743382598956426,
+        "entropy_min_head_norm": 0.3694256842136383,
+        "q_rms_max": 4.333226680755615
+      }
+    }
+  },
+  "g2_unify": {
+    "desc": "ZCA coords + diag-equivalent weights (stable)",
+    "points": {
+      "step_0025000": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 27.86114501953125,
+            "entropy_norm_mean": 0.6350169529517492,
+            "entropy_min_head_norm": 0.4573235809803009,
+            "worst_block": 4,
+            "q_rms_max": 1.389325499534607,
+            "k_rms_max": 1.3952938318252563
+          },
+          "0.3": {
+            "max_logit": 20.34702491760254,
+            "entropy_norm_mean": 0.7515369554360708,
+            "entropy_min_head_norm": 0.50496506690979,
+            "worst_block": 2,
+            "q_rms_max": 1.1794095039367676,
+            "k_rms_max": 1.221419334411621
+          },
+          "0.5": {
+            "max_logit": 14.815298080444336,
+            "entropy_norm_mean": 0.8106969644625982,
+            "entropy_min_head_norm": 0.5105368494987488,
+            "worst_block": 2,
+            "q_rms_max": 1.0257326364517212,
+            "k_rms_max": 1.1316360235214233
+          },
+          "0.7": {
+            "max_logit": 13.557382583618164,
+            "entropy_norm_mean": 0.8660746614138285,
+            "entropy_min_head_norm": 0.5300785303115845,
+            "worst_block": 2,
+            "q_rms_max": 0.9350401163101196,
+            "k_rms_max": 1.0477533340454102
+          },
+          "0.9": {
+            "max_logit": 9.416425704956055,
+            "entropy_norm_mean": 0.9530215015014013,
+            "entropy_min_head_norm": 0.6308666467666626,
+            "worst_block": 2,
+            "q_rms_max": 0.7465082406997681,
+            "k_rms_max": 0.8638916015625
+          }
+        },
+        "max_logit": 27.86114501953125,
+        "entropy_norm_mean": 0.8032694071531296,
+        "entropy_min_head_norm": 0.4573235809803009,
+        "q_rms_max": 1.389325499534607
+      },
+      "last": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 30.459054946899414,
+            "entropy_norm_mean": 0.6119341552257538,
+            "entropy_min_head_norm": 0.4201982319355011,
+            "worst_block": 4,
+            "q_rms_max": 1.4433295726776123,
+            "k_rms_max": 1.5377517938613892
+          },
+          "0.3": {
+            "max_logit": 22.673080444335938,
+            "entropy_norm_mean": 0.7367417762676874,
+            "entropy_min_head_norm": 0.4838966429233551,
+            "worst_block": 2,
+            "q_rms_max": 1.2166658639907837,
+            "k_rms_max": 1.355208158493042
+          },
+          "0.5": {
+            "max_logit": 16.8123779296875,
+            "entropy_norm_mean": 0.7988957365353903,
+            "entropy_min_head_norm": 0.48625996708869934,
+            "worst_block": 2,
+            "q_rms_max": 1.060003399848938,
+            "k_rms_max": 1.2612696886062622
+          },
+          "0.7": {
+            "max_logit": 15.028972625732422,
+            "entropy_norm_mean": 0.8520310868819555,
+            "entropy_min_head_norm": 0.5039218068122864,
+            "worst_block": 2,
+            "q_rms_max": 0.9714100956916809,
+            "k_rms_max": 1.1786555051803589
+          },
+          "0.9": {
+            "max_logit": 11.267528533935547,
+            "entropy_norm_mean": 0.9401448915402094,
+            "entropy_min_head_norm": 0.6053122282028198,
+            "worst_block": 2,
+            "q_rms_max": 0.7945296168327332,
+            "k_rms_max": 1.0168616771697998
+          }
+        },
+        "max_logit": 30.459054946899414,
+        "entropy_norm_mean": 0.7879495292901992,
+        "entropy_min_head_norm": 0.4201982319355011,
+        "q_rms_max": 1.4433295726776123
+      }
+    }
+  },
+  "c1_diag_conv": {
+    "desc": "equal weight (fp32 cosine, stable)",
+    "points": {
+      "step_0100000": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 28.067747116088867,
+            "entropy_norm_mean": 0.5519960472981135,
+            "entropy_min_head_norm": 0.0948934331536293,
+            "worst_block": 4,
+            "q_rms_max": 1.5642321109771729,
+            "k_rms_max": 1.5372883081436157
+          },
+          "0.3": {
+            "max_logit": 21.032535552978516,
+            "entropy_norm_mean": 0.7025025089581808,
+            "entropy_min_head_norm": 0.28352245688438416,
+            "worst_block": 4,
+            "q_rms_max": 1.29037606716156,
+            "k_rms_max": 1.2655210494995117
+          },
+          "0.5": {
+            "max_logit": 17.276111602783203,
+            "entropy_norm_mean": 0.7757369776566824,
+            "entropy_min_head_norm": 0.4392800033092499,
+            "worst_block": 4,
+            "q_rms_max": 1.134140968322754,
+            "k_rms_max": 1.1682438850402832
+          },
+          "0.7": {
+            "max_logit": 16.654159545898438,
+            "entropy_norm_mean": 0.8265715142091116,
+            "entropy_min_head_norm": 0.5289087295532227,
+            "worst_block": 2,
+            "q_rms_max": 1.089376449584961,
+            "k_rms_max": 1.1070085763931274
+          },
+          "0.9": {
+            "max_logit": 14.410761833190918,
+            "entropy_norm_mean": 0.8916197766860327,
+            "entropy_min_head_norm": 0.5614151954650879,
+            "worst_block": 2,
+            "q_rms_max": 0.9675654172897339,
+            "k_rms_max": 1.07492196559906
+          }
+        },
+        "max_logit": 28.067747116088867,
+        "entropy_norm_mean": 0.7496853649616242,
+        "entropy_min_head_norm": 0.0948934331536293,
+        "q_rms_max": 1.5642321109771729
+      },
+      "step_0200000": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 30.263429641723633,
+            "entropy_norm_mean": 0.5490294521053632,
+            "entropy_min_head_norm": 0.056146830320358276,
+            "worst_block": 4,
+            "q_rms_max": 1.6272867918014526,
+            "k_rms_max": 1.864891767501831
+          },
+          "0.3": {
+            "max_logit": 20.920368194580078,
+            "entropy_norm_mean": 0.7016178915898005,
+            "entropy_min_head_norm": 0.22586733102798462,
+            "worst_block": 4,
+            "q_rms_max": 1.3203431367874146,
+            "k_rms_max": 1.5788568258285522
+          },
+          "0.5": {
+            "max_logit": 17.08428382873535,
+            "entropy_norm_mean": 0.7725127041339874,
+            "entropy_min_head_norm": 0.39628663659095764,
+            "worst_block": 4,
+            "q_rms_max": 1.188429355621338,
+            "k_rms_max": 1.4351253509521484
+          },
+          "0.7": {
+            "max_logit": 17.155805587768555,
+            "entropy_norm_mean": 0.8207183182239532,
+            "entropy_min_head_norm": 0.5065066814422607,
+            "worst_block": 1,
+            "q_rms_max": 1.130081295967102,
+            "k_rms_max": 1.3367952108383179
+          },
+          "0.9": {
+            "max_logit": 15.761151313781738,
+            "entropy_norm_mean": 0.880944495399793,
+            "entropy_min_head_norm": 0.5429370403289795,
+            "worst_block": 2,
+            "q_rms_max": 0.9916390776634216,
+            "k_rms_max": 1.3080739974975586
+          }
+        },
+        "max_logit": 30.263429641723633,
+        "entropy_norm_mean": 0.7449645722905796,
+        "entropy_min_head_norm": 0.056146830320358276,
+        "q_rms_max": 1.6272867918014526
+      },
+      "step_0300000": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 31.176252365112305,
+            "entropy_norm_mean": 0.5494369144241015,
+            "entropy_min_head_norm": 0.05358609929680824,
+            "worst_block": 4,
+            "q_rms_max": 1.7262688875198364,
+            "k_rms_max": 1.9906444549560547
+          },
+          "0.3": {
+            "max_logit": 21.291404724121094,
+            "entropy_norm_mean": 0.7018773853778839,
+            "entropy_min_head_norm": 0.22617904841899872,
+            "worst_block": 4,
+            "q_rms_max": 1.3802814483642578,
+            "k_rms_max": 1.6592758893966675
+          },
+          "0.5": {
+            "max_logit": 17.94499969482422,
+            "entropy_norm_mean": 0.7708165893952051,
+            "entropy_min_head_norm": 0.3976820111274719,
+            "worst_block": 4,
+            "q_rms_max": 1.229894995689392,
+            "k_rms_max": 1.4967918395996094
+          },
+          "0.7": {
+            "max_logit": 18.1727294921875,
+            "entropy_norm_mean": 0.8183685342470804,
+            "entropy_min_head_norm": 0.4966800808906555,
+            "worst_block": 1,
+            "q_rms_max": 1.1535078287124634,
+            "k_rms_max": 1.3829855918884277
+          },
+          "0.9": {
+            "max_logit": 15.707596778869629,
+            "entropy_norm_mean": 0.8786705831686655,
+            "entropy_min_head_norm": 0.5367265343666077,
+            "worst_block": 2,
+            "q_rms_max": 0.9904162287712097,
+            "k_rms_max": 1.346160888671875
+          }
+        },
+        "max_logit": 31.176252365112305,
+        "entropy_norm_mean": 0.7438340013225873,
+        "entropy_min_head_norm": 0.05358609929680824,
+        "q_rms_max": 1.7262688875198364
+      },
+      "step_0400000": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 34.26118850708008,
+            "entropy_norm_mean": 0.5493062809109688,
+            "entropy_min_head_norm": 0.05344417691230774,
+            "worst_block": 4,
+            "q_rms_max": 1.7955402135849,
+            "k_rms_max": 2.058663845062256
+          },
+          "0.3": {
+            "max_logit": 21.483774185180664,
+            "entropy_norm_mean": 0.7015904287497202,
+            "entropy_min_head_norm": 0.2277379184961319,
+            "worst_block": 4,
+            "q_rms_max": 1.4184081554412842,
+            "k_rms_max": 1.694014549255371
+          },
+          "0.5": {
+            "max_logit": 18.518165588378906,
+            "entropy_norm_mean": 0.7698215991258621,
+            "entropy_min_head_norm": 0.3992328345775604,
+            "worst_block": 4,
+            "q_rms_max": 1.2551969289779663,
+            "k_rms_max": 1.519985318183899
+          },
+          "0.7": {
+            "max_logit": 18.906225204467773,
+            "entropy_norm_mean": 0.8173369467258453,
+            "entropy_min_head_norm": 0.49156588315963745,
+            "worst_block": 1,
+            "q_rms_max": 1.1683018207550049,
+            "k_rms_max": 1.3996405601501465
+          },
+          "0.9": {
+            "max_logit": 15.787068367004395,
+            "entropy_norm_mean": 0.8780555129051208,
+            "entropy_min_head_norm": 0.5351706743240356,
+            "worst_block": 2,
+            "q_rms_max": 0.9879565238952637,
+            "k_rms_max": 1.3557493686676025
+          }
+        },
+        "max_logit": 34.26118850708008,
+        "entropy_norm_mean": 0.7432221536835034,
+        "entropy_min_head_norm": 0.05344417691230774,
+        "q_rms_max": 1.7955402135849
+      },
+      "last": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 34.26118850708008,
+            "entropy_norm_mean": 0.5493062809109688,
+            "entropy_min_head_norm": 0.05344417691230774,
+            "worst_block": 4,
+            "q_rms_max": 1.7955402135849,
+            "k_rms_max": 2.058663845062256
+          },
+          "0.3": {
+            "max_logit": 21.483774185180664,
+            "entropy_norm_mean": 0.7015904287497202,
+            "entropy_min_head_norm": 0.2277379184961319,
+            "worst_block": 4,
+            "q_rms_max": 1.4184081554412842,
+            "k_rms_max": 1.694014549255371
+          },
+          "0.5": {
+            "max_logit": 18.518165588378906,
+            "entropy_norm_mean": 0.7698215991258621,
+            "entropy_min_head_norm": 0.3992328345775604,
+            "worst_block": 4,
+            "q_rms_max": 1.2551969289779663,
+            "k_rms_max": 1.519985318183899
+          },
+          "0.7": {
+            "max_logit": 18.906225204467773,
+            "entropy_norm_mean": 0.8173369467258453,
+            "entropy_min_head_norm": 0.49156588315963745,
+            "worst_block": 1,
+            "q_rms_max": 1.1683018207550049,
+            "k_rms_max": 1.3996405601501465
+          },
+          "0.9": {
+            "max_logit": 15.787068367004395,
+            "entropy_norm_mean": 0.8780555129051208,
+            "entropy_min_head_norm": 0.5351706743240356,
+            "worst_block": 2,
+            "q_rms_max": 0.9879565238952637,
+            "k_rms_max": 1.3557493686676025
+          }
+        },
+        "max_logit": 34.26118850708008,
+        "entropy_norm_mean": 0.7432221536835034,
+        "entropy_min_head_norm": 0.05344417691230774,
+        "q_rms_max": 1.7955402135849
+      }
+    }
+  },
+  "c2_fixg1_conv": {
+    "desc": "gamma=1 (fp32 cosine, stable)",
+    "points": {
+      "step_0100000": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 27.359514236450195,
+            "entropy_norm_mean": 0.5659360488255819,
+            "entropy_min_head_norm": 0.11827375739812851,
+            "worst_block": 8,
+            "q_rms_max": 1.3938305377960205,
+            "k_rms_max": 1.5153212547302246
+          },
+          "0.3": {
+            "max_logit": 22.773218154907227,
+            "entropy_norm_mean": 0.7002089569965998,
+            "entropy_min_head_norm": 0.27674973011016846,
+            "worst_block": 8,
+            "q_rms_max": 1.1977262496948242,
+            "k_rms_max": 1.3239853382110596
+          },
+          "0.5": {
+            "max_logit": 20.406475067138672,
+            "entropy_norm_mean": 0.7628714193900427,
+            "entropy_min_head_norm": 0.40321534872055054,
+            "worst_block": 4,
+            "q_rms_max": 1.1605383157730103,
+            "k_rms_max": 1.305754542350769
+          },
+          "0.7": {
+            "max_logit": 20.721248626708984,
+            "entropy_norm_mean": 0.8070468852917353,
+            "entropy_min_head_norm": 0.41061127185821533,
+            "worst_block": 4,
+            "q_rms_max": 1.1371314525604248,
+            "k_rms_max": 1.3020548820495605
+          },
+          "0.9": {
+            "max_logit": 17.549787521362305,
+            "entropy_norm_mean": 0.8636551400025686,
+            "entropy_min_head_norm": 0.4604867100715637,
+            "worst_block": 4,
+            "q_rms_max": 1.0161237716674805,
+            "k_rms_max": 1.1982871294021606
+          }
+        },
+        "max_logit": 27.359514236450195,
+        "entropy_norm_mean": 0.7399436901013057,
+        "entropy_min_head_norm": 0.11827375739812851,
+        "q_rms_max": 1.3938305377960205
+      },
+      "step_0200000": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 29.470911026000977,
+            "entropy_norm_mean": 0.5779399275779724,
+            "entropy_min_head_norm": 0.07728339731693268,
+            "worst_block": 8,
+            "q_rms_max": 1.3971701860427856,
+            "k_rms_max": 2.086826801300049
+          },
+          "0.3": {
+            "max_logit": 26.675992965698242,
+            "entropy_norm_mean": 0.7048658678929011,
+            "entropy_min_head_norm": 0.2185075432062149,
+            "worst_block": 8,
+            "q_rms_max": 1.2349573373794556,
+            "k_rms_max": 1.7551640272140503
+          },
+          "0.5": {
+            "max_logit": 23.155275344848633,
+            "entropy_norm_mean": 0.760786215464274,
+            "entropy_min_head_norm": 0.3466956615447998,
+            "worst_block": 8,
+            "q_rms_max": 1.1904757022857666,
+            "k_rms_max": 1.6046873331069946
+          },
+          "0.7": {
+            "max_logit": 21.568817138671875,
+            "entropy_norm_mean": 0.8026664207379023,
+            "entropy_min_head_norm": 0.3930186927318573,
+            "worst_block": 4,
+            "q_rms_max": 1.1603739261627197,
+            "k_rms_max": 1.377827525138855
+          },
+          "0.9": {
+            "max_logit": 19.93756866455078,
+            "entropy_norm_mean": 0.8555811494588852,
+            "entropy_min_head_norm": 0.4405745267868042,
+            "worst_block": 4,
+            "q_rms_max": 1.038474440574646,
+            "k_rms_max": 1.24495530128479
+          }
+        },
+        "max_logit": 29.470911026000977,
+        "entropy_norm_mean": 0.740367916226387,
+        "entropy_min_head_norm": 0.07728339731693268,
+        "q_rms_max": 1.3971701860427856
+      },
+      "step_0300000": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 31.7343807220459,
+            "entropy_norm_mean": 0.5809574276208878,
+            "entropy_min_head_norm": 0.0673382356762886,
+            "worst_block": 8,
+            "q_rms_max": 1.4407404661178589,
+            "k_rms_max": 2.48276948928833
+          },
+          "0.3": {
+            "max_logit": 27.953828811645508,
+            "entropy_norm_mean": 0.70590540766716,
+            "entropy_min_head_norm": 0.20015016198158264,
+            "worst_block": 8,
+            "q_rms_max": 1.2678157091140747,
+            "k_rms_max": 2.004962205886841
+          },
+          "0.5": {
+            "max_logit": 23.673006057739258,
+            "entropy_norm_mean": 0.7597661664088567,
+            "entropy_min_head_norm": 0.3275044858455658,
+            "worst_block": 8,
+            "q_rms_max": 1.2129122018814087,
+            "k_rms_max": 1.810863971710205
+          },
+          "0.7": {
+            "max_logit": 22.215526580810547,
+            "entropy_norm_mean": 0.8010061631600062,
+            "entropy_min_head_norm": 0.3855332136154175,
+            "worst_block": 4,
+            "q_rms_max": 1.1738033294677734,
+            "k_rms_max": 1.5533783435821533
+          },
+          "0.9": {
+            "max_logit": 20.41973876953125,
+            "entropy_norm_mean": 0.854369988044103,
+            "entropy_min_head_norm": 0.43970000743865967,
+            "worst_block": 4,
+            "q_rms_max": 1.04291570186615,
+            "k_rms_max": 1.2605745792388916
+          }
+        },
+        "max_logit": 31.7343807220459,
+        "entropy_norm_mean": 0.7404010305802028,
+        "entropy_min_head_norm": 0.0673382356762886,
+        "q_rms_max": 1.4407404661178589
+      },
+      "step_0400000": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 33.38693618774414,
+            "entropy_norm_mean": 0.5813211798667908,
+            "entropy_min_head_norm": 0.0635199248790741,
+            "worst_block": 8,
+            "q_rms_max": 1.4733693599700928,
+            "k_rms_max": 2.6653122901916504
+          },
+          "0.3": {
+            "max_logit": 28.150720596313477,
+            "entropy_norm_mean": 0.7058483610550562,
+            "entropy_min_head_norm": 0.19270476698875427,
+            "worst_block": 8,
+            "q_rms_max": 1.2865500450134277,
+            "k_rms_max": 2.101191520690918
+          },
+          "0.5": {
+            "max_logit": 23.68320655822754,
+            "entropy_norm_mean": 0.7591432879368464,
+            "entropy_min_head_norm": 0.3197394013404846,
+            "worst_block": 8,
+            "q_rms_max": 1.2249345779418945,
+            "k_rms_max": 1.8898428678512573
+          },
+          "0.7": {
+            "max_logit": 22.52444839477539,
+            "entropy_norm_mean": 0.8003198802471161,
+            "entropy_min_head_norm": 0.3816260099411011,
+            "worst_block": 4,
+            "q_rms_max": 1.1800124645233154,
+            "k_rms_max": 1.635746717453003
+          },
+          "0.9": {
+            "max_logit": 20.07192039489746,
+            "entropy_norm_mean": 0.8541380067666372,
+            "entropy_min_head_norm": 0.4411555826663971,
+            "worst_block": 4,
+            "q_rms_max": 1.0436909198760986,
+            "k_rms_max": 1.266485571861267
+          }
+        },
+        "max_logit": 33.38693618774414,
+        "entropy_norm_mean": 0.7401541431744894,
+        "entropy_min_head_norm": 0.0635199248790741,
+        "q_rms_max": 1.4733693599700928
+      },
+      "last": {
+        "by_t": {
+          "0.1": {
+            "max_logit": 33.38693618774414,
+            "entropy_norm_mean": 0.5813211798667908,
+            "entropy_min_head_norm": 0.0635199248790741,
+            "worst_block": 8,
+            "q_rms_max": 1.4733693599700928,
+            "k_rms_max": 2.6653122901916504
+          },
+          "0.3": {
+            "max_logit": 28.150720596313477,
+            "entropy_norm_mean": 0.7058483610550562,
+            "entropy_min_head_norm": 0.19270476698875427,
+            "worst_block": 8,
+            "q_rms_max": 1.2865500450134277,
+            "k_rms_max": 2.101191520690918
+          },
+          "0.5": {
+            "max_logit": 23.68320655822754,
+            "entropy_norm_mean": 0.7591432879368464,
+            "entropy_min_head_norm": 0.3197394013404846,
+            "worst_block": 8,
+            "q_rms_max": 1.2249345779418945,
+            "k_rms_max": 1.8898428678512573
+          },
+          "0.7": {
+            "max_logit": 22.52444839477539,
+            "entropy_norm_mean": 0.8003198802471161,
+            "entropy_min_head_norm": 0.3816260099411011,
+            "worst_block": 4,
+            "q_rms_max": 1.1800124645233154,
+            "k_rms_max": 1.635746717453003
+          },
+          "0.9": {
+            "max_logit": 20.07192039489746,
+            "entropy_norm_mean": 0.8541380067666372,
+            "entropy_min_head_norm": 0.4411555826663971,
+            "worst_block": 4,
+            "q_rms_max": 1.0436909198760986,
+            "k_rms_max": 1.266485571861267
+          }
+        },
+        "max_logit": 33.38693618774414,
+        "entropy_norm_mean": 0.7401541431744894,
+        "entropy_min_head_norm": 0.0635199248790741,
+        "q_rms_max": 1.4733693599700928
+      }
+    }
+  }
+}
