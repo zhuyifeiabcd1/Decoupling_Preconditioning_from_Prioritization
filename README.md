@@ -105,7 +105,7 @@ All 38 DiT-B checkpoints from the paper and technical appendices are hosted at *
 Third-party frozen autoencoders are downloaded directly from upstream Hugging Face repositories (not redistributed here):
 - DINOv2-B RAE: `nyu-visionx/RAE-dinov2-wReg-base-ViTXL-n08`
 - MAE-B RAE: `nyu-visionx/RAE-mae-base-p16-ViTXL-n08`
-- SD-VAE: `stabilityai/sd-vae-ft-mse`
+- SD-VAE: `stabilityai/sd-vae-ft-ema`
 
 ---
 
