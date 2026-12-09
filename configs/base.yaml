@@ -1,0 +1,50 @@
+# Base config — every run yaml inherits this and overrides ONLY:
+#   run_id, whitening.variant, latent.kind, train.steps  (CODE_PLAN §5)
+run_id: null            # REQUIRED override
+seed: 0
+
+latent:
+  kind: dinov2          # dinov2 | sdvae
+  token_dim: 768        # 16 for sdvae (set in r010 yaml)
+  num_tokens: 256
+
+whitening:
+  variant: null         # REQUIRED override: none|scalar|diag|zca|zca_pow{25,50,75}|zca_pow-50|pca|learned
+  stats_dir: stats      # relative to DATA_ROOT; whitener_<variant>.pt
+
+loss_weight:            # spectral loss weighting (NEW-IDEA module, zca_rae/loss_weight.py)
+  mode: none            # none | spectral_pow | raw_equiv
+  ref: diag             # raw_equiv only: whose implicit raw-space weighting to mimic
+  gamma_start: 1.0      # spectral_pow schedule: linear gamma_start -> gamma_end
+  gamma_end: 0.0        #   over the first anneal_end_frac of training
+  anneal_end_frac: 0.6
+
+model:
+  hidden: 768
+  depth: 12
+  heads: 12
+  num_classes: 1000
+
+train:
+  steps: 100000
+  batch_size: 256
+  lr: 1.0e-4
+  betas: [0.9, 0.95]
+  weight_decay: 0.0
+  grad_clip: 1.0
+  grad_skip_factor: 4.0   # skip steps with grad_norm > 4x running EMA (loss-cliff guard, 2026-07-08); 0 disables
+  label_dropout: 0.1
+  t_kind: uniform       # FROZEN for all gate runs; do not change
+  ema_decay: 0.9999
+  precision: bf16
+  ckpt_every: 5000
+  snapshot_every: 25000
+  num_workers: 8
+
+eval:
+  every: 25000
+  n_samples: 10000      # class-balanced, 10 per class
+  sampler_steps: 50
+  shift_alpha: 3.0      # set once from R004, then FROZEN project-wide
+  cfg_scales: [1.0, 1.5]  # 1.0 = no-CFG (primary gate metric)
+  sample_seeds: [0, 1]

@@ -1,0 +1,10 @@
+# Time-axis weighting baseline (SD3-style logit-normal t-sampling ==
+# importance-weighted time axis). Defends "feature-spectrum axis is
+# orthogonal to time-axis weighting". PENDING user approval to run.
+inherit: base.yaml
+run_id: g6_lognorm
+whitening:
+  variant: diag
+train:
+  steps: 60000
+  t_kind: lognorm

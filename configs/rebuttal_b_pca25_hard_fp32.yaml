@@ -1,0 +1,9 @@
+inherit: rebuttal_b_equal_fp32.yaml
+run_id: e4_b_pca25_hard_fp32_s0
+# Truncated PCA-subspace loss: weight 4 on the top 25% Sigma_y directions, 0 elsewhere.
+loss_weight:
+  mode: pca_hard
+  head_fraction: 0.25
+  head_weight: 4.0
+train:
+  full_state_steps: []

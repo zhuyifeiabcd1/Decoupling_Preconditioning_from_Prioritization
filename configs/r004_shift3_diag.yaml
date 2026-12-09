@@ -1,0 +1,8 @@
+inherit: base.yaml
+run_id: r004_shift3_diag
+whitening:
+  variant: diag
+train:
+  steps: 30000
+eval:
+  shift_alpha: 3.0

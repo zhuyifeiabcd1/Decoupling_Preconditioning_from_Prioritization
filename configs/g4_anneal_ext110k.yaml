@@ -1,0 +1,16 @@
+# Extend g4_anneal 60k -> 110k for the full headline curve.
+# anneal_end_frac rescaled so the ABSOLUTE schedule is unchanged:
+# original: gamma 1->0 over first 36k of 60k; here 36000/110000 = 0.327273,
+# giving the identical gamma(step) for every step (progress is step/total).
+inherit: base.yaml
+run_id: g4_anneal
+whitening:
+  variant: diag
+loss_weight:
+  mode: spectral_pow
+  gamma_start: 1.0
+  gamma_end: 0.0
+  anneal_end_frac: 0.327273
+train:
+  steps: 110000
+  grad_skip_abs: 0.8   # insurance only; g4's 60k attention logits are healthy (~26)

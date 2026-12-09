@@ -1,0 +1,19 @@
+# MoRAE-motivated control (2026-07-14): "original coordinates + matched
+# spectral weighting" vs "shaped coordinates + Euclidean" in the SHARPENING
+# direction. g3 (zca_pow-50 coordinates, plain MSE) reached 183.8@30k — worse
+# than diag's 147.7. raw_equiv(ref=zca_pow-50) reproduces g3's implicit
+# raw-space weighting EXACTLY while keeping diag coordinates/noising/decoder
+# path. If x4 >> g3 quality: g3's damage was the avoidable coordinate cost
+# (inverse-map/decoder amplification of compressed-direction residuals). If
+# x4 ~= g3: the damage was the weighting itself. Either outcome sharpens the
+# objective-vs-coordinate decomposition (companion to G2, which ran the same
+# control in the whitening direction: 93.4% weights).
+inherit: base.yaml
+run_id: x4_pow50_equiv
+whitening:
+  variant: diag
+loss_weight:
+  mode: raw_equiv
+  ref: zca_pow-50
+train:
+  steps: 30000

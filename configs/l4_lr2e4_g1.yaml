@@ -1,0 +1,13 @@
+# LR-sweep: gamma=1 at double lr.
+inherit: base.yaml
+run_id: l4_g1_lr2e4
+whitening:
+  variant: diag
+loss_weight:
+  mode: spectral_pow
+  gamma_start: 1.0
+  gamma_end: 1.0
+  anneal_end_frac: 0.0
+train:
+  steps: 30000
+  lr: 2.0e-4

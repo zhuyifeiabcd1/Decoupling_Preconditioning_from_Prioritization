@@ -1,0 +1,14 @@
+# Gamma dose-response point 1.5 (30k horizon, evals at 25k + 30k).
+# Tests the over-weighting side of the peak from the loss-weight interface
+# (the coordinate-side probe pow-50 already degraded: 183.8@30k).
+inherit: base.yaml
+run_id: x2_gamma15
+whitening:
+  variant: diag
+loss_weight:
+  mode: spectral_pow
+  gamma_start: 1.5
+  gamma_end: 1.5
+  anneal_end_frac: 0.0
+train:
+  steps: 30000

@@ -1,0 +1,12 @@
+# GATE G2 (unification): zca coordinates + diag-equivalent raw-space loss.
+# Prediction if "latent shaping ~= loss weighting": FID@30k ~= r004_shift3_diag
+# (147.7). Residual gap = the pure noising-geometry effect of coordinates.
+inherit: base.yaml
+run_id: g2_unify
+whitening:
+  variant: zca
+loss_weight:
+  mode: raw_equiv
+  ref: diag
+train:
+  steps: 30000

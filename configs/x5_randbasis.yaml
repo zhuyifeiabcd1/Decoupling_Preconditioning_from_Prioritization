@@ -1,0 +1,15 @@
+# Random-basis control: identical eigenvalue multiset as gamma=1, but paired
+# with a random orthogonal basis. Separates spectral-value/conditioning effects
+# from alignment with Sigma_y's eigendirections.
+inherit: base.yaml
+run_id: x5_randbasis
+whitening:
+  variant: diag
+loss_weight:
+  mode: spectral_pow
+  gamma_start: 1.0
+  gamma_end: 1.0
+  anneal_end_frac: 0.0
+  basis: random
+train:
+  steps: 30000

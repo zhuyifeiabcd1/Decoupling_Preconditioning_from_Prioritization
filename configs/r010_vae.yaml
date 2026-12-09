@@ -1,0 +1,10 @@
+inherit: base.yaml
+run_id: r010_vae
+latent:
+  kind: sdvae
+  token_dim: 16           # DiT in_dim=16; everything else identical (CODE_PLAN §3.4)
+  cache_dir: sdvae_cache  # train from s08-cached latents (avoids the 3.7x online
+                          # SD-VAE encoding cost that tripped the perf guard;
+                          # the guard itself is untouched)
+whitening:
+  variant: diag           # attribution anchor arm: standard scaling, NOT zca

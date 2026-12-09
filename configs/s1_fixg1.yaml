@@ -1,0 +1,16 @@
+# Seed-1 replicate of the WINNING method arm (fixed gamma=1), REVISED from
+# s1_anneal after the C3 flip. Final-eval only (error bars + stability).
+inherit: base.yaml
+run_id: s1_fixg1
+seed: 1
+whitening:
+  variant: diag
+loss_weight:
+  mode: spectral_pow
+  gamma_start: 1.0
+  gamma_end: 1.0
+  anneal_end_frac: 0.0
+train:
+  steps: 60000
+eval:
+  every: 60000

@@ -1,0 +1,23 @@
+# Convergence-regime method arm: identical official-style recipe as
+# c1_diag_conv (fp32/TF32, lr 2e-4 cosine -> 2e-5, warmup 4k, 400k steps),
+# only the loss differs: fixed gamma=1 spectral weighting. Tests whether the
+# matched-budget gain survives lr decay and convergence-scale training.
+inherit: base.yaml
+run_id: c2_fixg1_conv
+whitening:
+  variant: diag
+loss_weight:
+  mode: spectral_pow
+  gamma_start: 1.0
+  gamma_end: 1.0
+  anneal_end_frac: 0.0
+train:
+  steps: 400000
+  lr: 2.0e-4
+  lr_schedule: cosine
+  lr_final: 2.0e-5
+  warmup_steps: 4000
+  precision: fp32
+  snapshot_every: 100000
+eval:
+  every: 100000

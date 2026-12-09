@@ -1,0 +1,21 @@
+# Causal probe for entropy collapse: resume the diag baseline from its 50k
+# checkpoint (block-4 logits already 44 and growing; original trajectory
+# collapses at ~63.5k in 3/3 attempts) but switch the loss to fixed gamma=1
+# spectral weighting. If logit growth halts and the run sails through the
+# 63.5-66k zone, tail pressure of the weighting is causally upstream of the
+# collapse — closing the loop with g4's converse (growth re-ignites when
+# annealing reaches gamma=0).
+# Launch: --resume $DATA_ROOT/runs/r004_shift3_diag/step_0050000.pt
+inherit: base.yaml
+run_id: x3_rescue_g1
+whitening:
+  variant: diag
+loss_weight:
+  mode: spectral_pow
+  gamma_start: 1.0
+  gamma_end: 1.0
+  anneal_end_frac: 0.0
+train:
+  steps: 66000
+eval:
+  every: 66000   # single final eval; stability (not FID) is the endpoint here

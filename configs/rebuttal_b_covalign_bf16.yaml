@@ -1,0 +1,7 @@
+inherit: rebuttal_b_equal_bf16.yaml
+run_id: e4_b_covalign_bf16_flash_s0
+loss_weight:
+  mode: spectral_pow
+  gamma_start: 1.0
+  gamma_end: 1.0
+  anneal_end_frac: 0.0

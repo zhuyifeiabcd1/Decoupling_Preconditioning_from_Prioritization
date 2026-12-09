@@ -1,0 +1,38 @@
+inherit: base.yaml
+run_id: e1_l_equal_fp32_s0
+seed: 0
+whitening:
+  variant: diag
+model:
+  hidden: 1024
+  depth: 24
+  heads: 16
+  attention_backend: efficient
+  checkpoint_blocks: false
+loss_weight:
+  mode: none
+time_weight:
+  mode: none
+train:
+  steps: 100000
+  batch_size: 256
+  microbatch_size: 64
+  gradient_accumulation_steps: 4
+  encoder_microbatch_size: 64
+  precision: fp32
+  fused_adamw: true
+  eps: 1.0e-8
+  lr: 2.0e-4
+  lr_schedule: cosine
+  lr_final: 2.0e-5
+  warmup_steps: 4000
+  grad_skip_warmup: 1000
+  ckpt_every: 5000
+  snapshot_every: 25000
+  milestone_steps: [25000, 50000, 75000, 100000]
+  full_state_steps: []
+  logit_probe_every: 1000
+  log_every: 50
+eval:
+  cfg_scales: [1.0]
+  sample_seeds: [0]

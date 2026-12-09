@@ -1,0 +1,9 @@
+inherit: rebuttal_b_equal_fp32.yaml
+run_id: e5_mae_b_equal_fp32_s0
+# E5 second-encoder short run: 100k schedule, launched with --stop-after-step 50000.
+latent:
+  kind: mae
+whitening:
+  stats_dir: stats_mae
+train:
+  full_state_steps: []

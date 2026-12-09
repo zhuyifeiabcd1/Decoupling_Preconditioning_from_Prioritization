@@ -1,0 +1,20 @@
+# Phase C2: SD-VAE latents + gamma=1 spectral weighting.
+# Control for "is the gain specific to anisotropic representation latents?"
+# Matched to r010_vae (same cached latents, same diag coords, same schedule);
+# only the loss differs, exactly as in the DINOv2 baseline-vs-gamma=1 pair.
+inherit: base.yaml
+run_id: p2_vae_g1
+latent:
+  kind: sdvae
+  token_dim: 16
+  cache_dir: sdvae_cache
+whitening:
+  variant: diag
+loss_weight:
+  mode: spectral_pow
+  gamma_start: 1.0
+  gamma_end: 1.0
+  anneal_end_frac: 0.0
+train:
+  steps: 50000
+  grad_skip_warmup: 1000

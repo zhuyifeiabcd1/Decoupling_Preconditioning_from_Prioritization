@@ -1,0 +1,17 @@
+# Extend g5_fixedgamma 60k -> 110k: kills the "spectral weighting only
+# accelerates early training" objection if g5 keeps descending below g4's
+# ~50.5 plateau (g4 full curve: 52.2@75k -> 50.5@100k -> 51.0@110k).
+# gamma is constant (1.0), so unlike g4's extension no schedule rescale is
+# needed — progress only enters through gamma_schedule, which is flat here.
+inherit: base.yaml
+run_id: g5_fixedgamma
+whitening:
+  variant: diag
+loss_weight:
+  mode: spectral_pow
+  gamma_start: 1.0
+  gamma_end: 1.0
+  anneal_end_frac: 0.0
+train:
+  steps: 110000
+  grad_skip_abs: 0.8   # insurance only; g5 logits 26.9@50k, head-weighted arms never collapsed

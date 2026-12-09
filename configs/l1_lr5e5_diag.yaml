@@ -1,0 +1,8 @@
+# LR-sweep: equal-weight baseline at half lr (fairness control).
+inherit: base.yaml
+run_id: l1_diag_lr5e5
+whitening:
+  variant: diag
+train:
+  steps: 30000
+  lr: 5.0e-5

@@ -1,0 +1,14 @@
+# Patch-2 P0: negative-gamma dose (loss-weight whitening-direction emphasis, diag
+# coords). Fills the fair whitening-direction dose curve + survival data.
+inherit: base.yaml
+run_id: p2_gn05
+whitening:
+  variant: diag
+loss_weight:
+  mode: spectral_pow
+  gamma_start: -0.5
+  gamma_end: -0.5
+  anneal_end_frac: 0.0
+train:
+  steps: 30000
+  grad_skip_warmup: 1000

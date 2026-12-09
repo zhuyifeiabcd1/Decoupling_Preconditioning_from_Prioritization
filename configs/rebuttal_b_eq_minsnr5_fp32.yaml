@@ -1,0 +1,9 @@
+inherit: rebuttal_b_equal_fp32.yaml
+run_id: e4_b_eq_minsnr5_fp32_s0
+# Min-SNR-5 adapted to the velocity loss: min((1-t)^2, 5 t^2) / E_uniform[.].
+time_weight:
+  mode: min_snr
+  gamma: 5.0
+  normalizer: 0.1591525046875438
+train:
+  full_state_steps: []

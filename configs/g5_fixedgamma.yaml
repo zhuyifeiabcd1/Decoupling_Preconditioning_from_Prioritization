@@ -1,0 +1,14 @@
+# Ablation: fixed gamma=1 (no annealing) — defends "annealing matters"
+# against "any head-heavy weighting works". Compare vs g4_anneal and diag
+# at 25k/50k/60k.
+inherit: base.yaml
+run_id: g5_fixedgamma
+whitening:
+  variant: diag
+loss_weight:
+  mode: spectral_pow
+  gamma_start: 1.0
+  gamma_end: 1.0
+  anneal_end_frac: 0.0
+train:
+  steps: 60000

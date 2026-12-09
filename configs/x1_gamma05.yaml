@@ -1,0 +1,14 @@
+# Gamma dose-response point 0.5 (30k horizon, evals at 25k + 30k).
+# Completes the single-peak curve: zca(~gamma->-1) 195.6 / diag(0) 147.7 /
+# 0.5 ? / g5(1) best / 1.5 ? / coordinate-sharpened(pow-50) 183.8, all @30k.
+inherit: base.yaml
+run_id: x1_gamma05
+whitening:
+  variant: diag
+loss_weight:
+  mode: spectral_pow
+  gamma_start: 0.5
+  gamma_end: 0.5
+  anneal_end_frac: 0.0
+train:
+  steps: 30000

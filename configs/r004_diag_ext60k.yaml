@@ -1,0 +1,8 @@
+# G4 baseline: resume r004_shift3_diag from its 30k last.pt and extend to 60k
+# (same run_id => s03 --resume auto picks up the existing checkpoint).
+inherit: base.yaml
+run_id: r004_shift3_diag
+whitening:
+  variant: diag
+train:
+  steps: 60000

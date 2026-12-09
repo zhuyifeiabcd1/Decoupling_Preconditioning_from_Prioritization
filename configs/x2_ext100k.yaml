@@ -1,0 +1,12 @@
+# Equal-horizon extension of the gamma=1.5 dose arm: 30k -> 100k (resumes).
+inherit: base.yaml
+run_id: x2_gamma15
+whitening:
+  variant: diag
+loss_weight:
+  mode: spectral_pow
+  gamma_start: 1.5
+  gamma_end: 1.5
+  anneal_end_frac: 0.0
+train:
+  steps: 100000

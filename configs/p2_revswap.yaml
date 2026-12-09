@@ -1,0 +1,13 @@
+# Patch-2 P0: the MISSING 2x2 cell — per-channel (diag) coordinates carrying the
+# ZCA-EQUIVALENT loss weights. raw_equiv(ref=zca) builds M = W_zca W_diag^{-1} so
+# the loss equals ||W_zca e_raw||^2 while training in diag coords. Reverse of g2_unify.
+inherit: base.yaml
+run_id: p2_revswap
+whitening:
+  variant: diag
+loss_weight:
+  mode: raw_equiv
+  ref: zca
+train:
+  steps: 30000
+  grad_skip_warmup: 1000   # seed grad-EMA from steady state (tail-heavy objective)

@@ -1,0 +1,15 @@
+# GATE G4 (the method): diag coordinates + spectral loss-weight annealing,
+# gamma: 1 -> 0 over the first 60% of training. Baseline = diag plain loss
+# extended to 60k (configs/r004_diag_ext60k.yaml). GO if annealed <= baseline
+# FID throughout and better at 60k; decisive comparison at matched steps.
+inherit: base.yaml
+run_id: g4_anneal
+whitening:
+  variant: diag
+loss_weight:
+  mode: spectral_pow
+  gamma_start: 1.0
+  gamma_end: 0.0
+  anneal_end_frac: 0.6
+train:
+  steps: 60000

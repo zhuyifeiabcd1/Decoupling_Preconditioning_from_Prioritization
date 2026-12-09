@@ -1,0 +1,10 @@
+# Seed-1 replicate of the diag baseline (stability n=2 + FID error bars).
+inherit: base.yaml
+run_id: s1_diag
+seed: 1
+whitening:
+  variant: diag
+train:
+  steps: 60000
+eval:
+  every: 60000   # error-bar arm: final-point eval only (saves ~4h each)

@@ -1,0 +1,9 @@
+inherit: rebuttal_l_equal_bf16.yaml
+run_id: e4_b_equal_bf16_flash_s0
+model:
+  hidden: 768
+  depth: 12
+  heads: 12
+train:
+  microbatch_size: 256
+  gradient_accumulation_steps: 1

@@ -1,0 +1,10 @@
+# GATE G3 (anti-whitening): sharpen the spectrum (W = Sigma^{+0.25}),
+# steepening the implicit curriculum. Compare FID@30k against diag (147.7)
+# and zca (195.6). If sharpen > diag, headline-grade support for
+# anisotropy-is-a-curriculum.
+inherit: base.yaml
+run_id: g3_sharpen
+whitening:
+  variant: zca_pow-50   # residual kappa_99 = 3968 (vs diag 23.9, zca 1.0)
+train:
+  steps: 30000

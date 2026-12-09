@@ -1,0 +1,11 @@
+inherit: rebuttal_l_equal_fp32.yaml
+run_id: e4_b_equal_fp32_s0
+model:
+  hidden: 768
+  depth: 12
+  heads: 12
+train:
+  microbatch_size: 256
+  gradient_accumulation_steps: 1
+  # Complete states at 25k/50k: E3 parents (kept for the B-COV pair as well).
+  full_state_steps: [25000, 50000]

@@ -1,0 +1,16 @@
+# GATE G7 (composition, REVISED 2026-07-09): time-axis weighting (lognorm t)
+# x the WINNING spectral variant (fixed gamma=1, per g5@50k=46.67 beating
+# annealed 57.45). If gains stack vs g6 (lognorm alone) and g5 (spectral
+# alone), the two axes are orthogonal.
+inherit: base.yaml
+run_id: g7_lognorm_fixg1
+whitening:
+  variant: diag
+loss_weight:
+  mode: spectral_pow
+  gamma_start: 1.0
+  gamma_end: 1.0
+  anneal_end_frac: 0.0
+train:
+  steps: 60000
+  t_kind: lognorm
