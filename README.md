@@ -4,7 +4,7 @@
 
 Yifei Zhu<sup>1,3\*</sup>, Mingyi Shi<sup>2</sup>, Yangyang Cai<sup>1</sup>, Miao Cheng<sup>1</sup>, Jun Dong<sup>4</sup>, Dafei Qin<sup>3</sup>, Taku Komura<sup>2\*</sup>, Yoshifumi Kitamura<sup>1\*</sup>
 
-<sup>1</sup>Tohoku University, Japan &nbsp;|&nbsp; <sup>2</sup>University of Hong Kong, Hong Kong &nbsp;|&nbsp; <sup>3</sup>Tencent Games Motus &nbsp;|&nbsp; <sup>4</sup>Tsinghua University, China &nbsp; (\*Corresponding authors)
+<sup>1</sup>Tohoku University, Japan &nbsp;|&nbsp; <sup>2</sup>University of Hong Kong, Hong Kong &nbsp;|&nbsp; <sup>3</sup>Tencent Games Motus &nbsp;|&nbsp; <sup>4</sup>Tsinghua University, China &nbsp; 
 
 > **Pretrained Checkpoints & Latent Statistics (Hugging Face):** **[`HAJIMIMANBO1/CovAlign-RAE`](https://huggingface.co/HAJIMIMANBO1/CovAlign-RAE)**
 
